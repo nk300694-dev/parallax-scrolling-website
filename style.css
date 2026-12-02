@@ -1,0 +1,175 @@
+/* Main Style - Made by Student */
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Navbar */
+.navbar{
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+.logo{
+    display: inline;
+}
+
+.navbar ul{
+    float: right;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li{
+    display: inline;
+    margin-left: 20px;
+}
+
+.navbar ul li a{
+    color: white;
+    text-decoration: none;
+}
+
+.navbar ul li a:hover{
+    color: yellow;
+}
+
+/* Hero Section */
+.hero{
+    height: 100vh;
+    background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 250px;
+    color: white;
+}
+
+.hero h1{
+    font-size: 45px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.hero p{
+    font-size: 18px;
+}
+
+.hero button{
+    padding: 10px 25px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.hero button:hover{
+    background-color: darkgreen;
+}
+
+/* Content Sections */
+.content{
+    padding: 50px 30px;
+    text-align: center;
+    background-color: white;
+    border-bottom: 2px solid #ddd;
+}
+
+.content h2{
+    color: #333;
+}
+
+.content p{
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Boxes */
+.box{
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px;
+    display: inline-block;
+    width: 250px;
+    background-color: #f9f9f9;
+    box-shadow: 2px 2px 8px #ccc;
+}
+
+.box:hover{
+    background-color: #e8ffe8;
+}
+
+/* Parallax Sections */
+.parallax{
+    height: 350px;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 140px;
+    color: white;
+}
+
+.parallax h2{
+    font-size: 35px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.parallax1{
+    background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200');
+}
+
+.parallax2{
+    background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200');
+}
+
+/* Gallery Images */
+.content img{
+    width: 250px;
+    height: 160px;
+    margin: 10px;
+    border: 3px solid #333;
+    border-radius: 8px;
+}
+
+.content img:hover{
+    transform: scale(1.05);
+}
+
+/* Footer */
+.footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer a{
+    color: lightgreen;
+    text-decoration: none;
+}
+
+/* WhatsApp Floating Icon */
+.whatsapp{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.whatsapp img{
+    width: 35px;
+    height: 35px;
+}
